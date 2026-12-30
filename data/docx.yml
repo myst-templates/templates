@@ -8,3 +8,7 @@ templates:
     name: curvenote
     source: https://github.com/myst-templates/curvenote_docx
     latest: main
+  - organization: freekpols
+    name: Taylor & Francis
+    source: https://github.com/FreekPols/IJSE-template
+    latest: main
